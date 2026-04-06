@@ -18,7 +18,7 @@
   }
 
   .main-content {
-    @apply mt-[70px] p-5 max-w-[1200px] mx-auto w-full min-h-[calc(100vh-70px)] flex flex-col gap-8 animate-in fade-in duration-500;
+    @apply mt-[70px] p-5 max-w-[1200px] mx-auto w-full min-h-[calc(100vh-70px)] flex flex-col gap-8;
   }
 
   /* Target Container for Chat, Map, Health, Usage */
@@ -33,10 +33,6 @@
 
   .card {
     @apply bg-slate-900/50 backdrop-blur-sm border border-slate-800/50 rounded-2xl p-6 shadow-xl transition-all duration-300 hover:border-slate-700/50 hover:bg-slate-900/80;
-  }
-
-  .grid {
-    @apply grid gap-6;
   }
 
   /* Typography & Forms */
@@ -56,12 +52,9 @@
     @apply bg-slate-800 text-slate-200 border border-slate-700 hover:bg-slate-700 hover:text-white;
   }
 
-  /* Brand Branding */
+  /* Brand */
   .app-logo {
     @apply h-[50px] w-auto transition-transform hover:scale-105;
-  }
-
-    @apply h-[180px] w-auto mb-8 mx-auto;
   }
 
   .landing-container {
@@ -76,7 +69,7 @@
   }
 
   .get-started-btn:hover {
-    @apply -translate-y-1 scale-105;
+    transform: translateY(-4px) scale(1.05);
     box-shadow: 0 15px 40px rgba(124, 58, 237, 0.4);
   }
 
@@ -94,21 +87,19 @@
   @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
 }
 
-/* Responsive Grid Shortcuts */
-.cols-1 { @apply grid-cols-1; }
-.cols-2 { @apply grid-cols-1 md:grid-cols-2; }
-.cols-3 { @apply grid-cols-1 md:grid-cols-2 lg:grid-cols-3; }
-.cols-4 { @apply grid-cols-1 md:grid-cols-2 lg:grid-cols-4; }
-
 /* Scrollbar Styling */
 ::-webkit-scrollbar {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  @apply bg-slate-950;
+  background: #020617;
 }
 ::-webkit-scrollbar-thumb {
-  @apply bg-slate-800 rounded-full hover:bg-slate-700 transition-colors;
+  background: #1e293b;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
 }
 
 /* Modern Chat UI System */

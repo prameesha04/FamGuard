@@ -46,17 +46,31 @@ const Login = ({ initialMode = true }) => {
         
         <form onSubmit={handleSubmit} className="space-y-5 relative z-10">
           {!isLogin && (
-            <div>
-              <label className="block text-xs font-bold text-slate-500 uppercase tracking-widest mb-2 px-1">Full Name</label>
-              <input 
-                type="text" 
-                className="input" 
-                placeholder="Enter your name" 
-                value={name}
-                onChange={e => setName(e.target.value)}
-                required
-              />
-            </div>
+            <>
+              <div>
+                <label className="block text-xs font-bold text-slate-500 uppercase tracking-widest mb-2 px-1">Full Name</label>
+                <input 
+                  type="text" 
+                  className="input" 
+                  placeholder="Enter your name" 
+                  value={name}
+                  onChange={e => setName(e.target.value)}
+                  required
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-slate-500 uppercase tracking-widest mb-2 px-1">Register as</label>
+                <select 
+                  className="input cursor-pointer"
+                  value={role}
+                  onChange={e => setRole(e.target.value)}
+                  required
+                >
+                  <option value="PARENT">Parent</option>
+                  <option value="CHILD">Child</option>
+                </select>
+              </div>
+            </>
           )}
           
           <div>
